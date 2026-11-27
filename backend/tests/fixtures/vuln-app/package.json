@@ -1,0 +1,18 @@
+{
+  "name": "vuln-app",
+  "version": "1.0.0",
+  "description": "SEEDED VULNERABLE FIXTURE for RiskScope tests/evaluation. All secrets are synthetic and fake; all vulnerabilities are deliberately seeded and labelled in tests/fixtures/vuln-app/LABELS.md.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "postinstall": "echo postinstall hook"
+  },
+  "dependencies": {
+    "express": "4.19.2",
+    "lodash": "4.17.20",
+    "minimist": "1.2.5"
+  },
+  "devDependencies": {
+    "mocha": "10.7.0"
+  }
+}

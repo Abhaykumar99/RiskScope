@@ -1,0 +1,2418 @@
+{
+  "hypotheses": {
+    "H1": {
+      "verdict": "supported",
+      "why": "100.0% of reachable-critical in top 10 (>=70%) and NDCG@10 0.9663 > BL-4 0.9225."
+    },
+    "H2": {
+      "verdict": "not supported",
+      "why": "Triage items 20 -> 18 (10.0% fewer, target >=20%); distinct-problem recall 100% vs ungrouped 100% (rows [1, 2, 3, 4, 5, 6, 7, 8, 9, 10] vs [1, 2, 3, 4, 5, 6, 7, 8, 9, 10])."
+    },
+    "H3": {
+      "verdict": "supported",
+      "why": "Recall on the frozen-reachable subset (rows 1-6): 6/6 = 100% (target >=90%). Reachability only labels findings; the pipeline drops none."
+    },
+    "H4": {
+      "verdict": "not supported",
+      "why": "No corroboration-based suppression exists in the pipeline: confidence only feeds the risk score; no finding is filtered. Dependency FPR VulnScope 0.0 vs BL-2 0.0 (difference 0.0 pp, target >=15 pp lower with recall loss <5 pp)."
+    },
+    "H5": {
+      "verdict": "supported",
+      "why": "Median full-pipeline scan 9.04s per repo (H5 <300s; NFR-05 <600s)."
+    },
+    "H6": {
+      "verdict": "not supported",
+      "why": "NDCG@10 VulnScope 0.9663 vs best single-tool baseline 1.0; triage cut 10.0% at distinct-problem recall 100% vs 100% ungrouped."
+    }
+  },
+  "repos": {
+    "clean-app": {
+      "ab0_agrees_bl4": true,
+      "configs": {
+        "AB-0": {
+          "metrics": {
+            "advisory_backed_fp": 0,
+            "config": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            },
+            "dependency": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            },
+            "distinct_rows_covered": [],
+            "overall": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            },
+            "sast": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            },
+            "secret": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            }
+          },
+          "ndcg10": 0.0,
+          "reach_crit": null,
+          "top10": [],
+          "triage_items": 0
+        },
+        "AB-1": {
+          "metrics": {
+            "advisory_backed_fp": 0,
+            "config": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            },
+            "dependency": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            },
+            "distinct_rows_covered": [],
+            "overall": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            },
+            "sast": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            },
+            "secret": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            }
+          },
+          "ndcg10": 0.0,
+          "reach_crit": null,
+          "top10": [],
+          "triage_items": 0
+        },
+        "AB-2": {
+          "metrics": {
+            "advisory_backed_fp": 0,
+            "config": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            },
+            "dependency": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            },
+            "distinct_rows_covered": [],
+            "overall": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            },
+            "sast": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            },
+            "secret": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            }
+          },
+          "ndcg10": 0.0,
+          "reach_crit": null,
+          "top10": [],
+          "triage_items": 0
+        },
+        "AB-3": {
+          "metrics": {
+            "advisory_backed_fp": 0,
+            "config": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            },
+            "dependency": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            },
+            "distinct_rows_covered": [],
+            "overall": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            },
+            "sast": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            },
+            "secret": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            }
+          },
+          "ndcg10": 0.0,
+          "reach_crit": null,
+          "top10": [],
+          "triage_items": 0
+        },
+        "BL-1": {
+          "metrics": {
+            "advisory_backed_fp": 0,
+            "config": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            },
+            "dependency": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            },
+            "distinct_rows_covered": [],
+            "overall": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            },
+            "sast": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            },
+            "secret": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            }
+          },
+          "ndcg10": 0.0,
+          "reach_crit": null,
+          "top10": [],
+          "triage_items": 0
+        },
+        "BL-2": {
+          "metrics": {
+            "advisory_backed_fp": 0,
+            "config": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            },
+            "dependency": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            },
+            "distinct_rows_covered": [],
+            "overall": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            },
+            "sast": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            },
+            "secret": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            }
+          },
+          "ndcg10": 0.0,
+          "reach_crit": null,
+          "top10": [],
+          "triage_items": 0
+        },
+        "BL-3": {
+          "metrics": {
+            "advisory_backed_fp": 0,
+            "config": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            },
+            "dependency": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            },
+            "distinct_rows_covered": [],
+            "overall": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            },
+            "sast": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            },
+            "secret": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            }
+          },
+          "ndcg10": 0.0,
+          "reach_crit": null,
+          "top10": [],
+          "triage_items": 0
+        },
+        "BL-4": {
+          "metrics": {
+            "advisory_backed_fp": 0,
+            "config": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            },
+            "dependency": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            },
+            "distinct_rows_covered": [],
+            "overall": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            },
+            "sast": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            },
+            "secret": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            }
+          },
+          "ndcg10": 0.0,
+          "reach_crit": null,
+          "top10": [],
+          "triage_items": 0
+        },
+        "BL-5/AB-3": {
+          "metrics": {
+            "advisory_backed_fp": 0,
+            "config": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            },
+            "dependency": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            },
+            "distinct_rows_covered": [],
+            "overall": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            },
+            "sast": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            },
+            "secret": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            }
+          },
+          "ndcg10": 0.0,
+          "reach_crit": null,
+          "top10": [],
+          "triage_items": 0
+        }
+      },
+      "dependency_fpr": {
+        "bl2_fp": 0,
+        "bl2_fpr": 0.0,
+        "tn_non_vulnerable_pinned": 1,
+        "vulnscope_fp": 0,
+        "vulnscope_fpr": 0.0
+      },
+      "expected_labelled_triples": [],
+      "labels_vs_live_agree": false,
+      "live_labelled_triples": [],
+      "live_osv_triples": 0,
+      "sbom_packages": 1,
+      "scan_time_baseline_medians_s": {
+        "config": 0.0,
+        "gitleaks": 1.0,
+        "osv": 0.48,
+        "semgrep": 6.27
+      },
+      "scan_time_full_median_s": 7.23,
+      "scan_time_full_range_s": [
+        7.14,
+        7.57
+      ]
+    },
+    "node-app": {
+      "ab0_agrees_bl4": true,
+      "configs": {
+        "AB-0": {
+          "metrics": {
+            "advisory_backed_fp": 1,
+            "config": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            },
+            "dependency": {
+              "f1": null,
+              "fn": 0,
+              "fp": 1,
+              "gt": 0,
+              "precision": 0.0,
+              "recall": null,
+              "tp": 0
+            },
+            "distinct_rows_covered": [],
+            "overall": {
+              "f1": null,
+              "fn": 0,
+              "fp": 1,
+              "gt": 0,
+              "precision": 0.0,
+              "recall": null,
+              "tp": 0
+            },
+            "sast": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            },
+            "secret": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            }
+          },
+          "ndcg10": 1.0,
+          "reach_crit": null,
+          "top10": [
+            [
+              "osv",
+              "GHSA-qw6h-vgh9-j6wx",
+              "medium",
+              "unreachable",
+              5.55
+            ]
+          ],
+          "triage_items": 1
+        },
+        "AB-1": {
+          "metrics": {
+            "advisory_backed_fp": 1,
+            "config": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            },
+            "dependency": {
+              "f1": null,
+              "fn": 0,
+              "fp": 1,
+              "gt": 0,
+              "precision": 0.0,
+              "recall": null,
+              "tp": 0
+            },
+            "distinct_rows_covered": [],
+            "overall": {
+              "f1": null,
+              "fn": 0,
+              "fp": 1,
+              "gt": 0,
+              "precision": 0.0,
+              "recall": null,
+              "tp": 0
+            },
+            "sast": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            },
+            "secret": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            }
+          },
+          "ndcg10": 1.0,
+          "reach_crit": null,
+          "top10": [
+            [
+              "osv",
+              "GHSA-qw6h-vgh9-j6wx",
+              "medium",
+              "unreachable",
+              5.55
+            ]
+          ],
+          "triage_items": 1
+        },
+        "AB-2": {
+          "metrics": {
+            "advisory_backed_fp": 1,
+            "config": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            },
+            "dependency": {
+              "f1": null,
+              "fn": 0,
+              "fp": 1,
+              "gt": 0,
+              "precision": 0.0,
+              "recall": null,
+              "tp": 0
+            },
+            "distinct_rows_covered": [],
+            "overall": {
+              "f1": null,
+              "fn": 0,
+              "fp": 1,
+              "gt": 0,
+              "precision": 0.0,
+              "recall": null,
+              "tp": 0
+            },
+            "sast": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            },
+            "secret": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            }
+          },
+          "ndcg10": 1.0,
+          "reach_crit": null,
+          "top10": [
+            [
+              "osv",
+              "GHSA-qw6h-vgh9-j6wx",
+              "medium",
+              "unreachable",
+              5.55
+            ]
+          ],
+          "triage_items": 1
+        },
+        "AB-3": {
+          "metrics": {
+            "advisory_backed_fp": 1,
+            "config": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            },
+            "dependency": {
+              "f1": null,
+              "fn": 0,
+              "fp": 1,
+              "gt": 0,
+              "precision": 0.0,
+              "recall": null,
+              "tp": 0
+            },
+            "distinct_rows_covered": [],
+            "overall": {
+              "f1": null,
+              "fn": 0,
+              "fp": 1,
+              "gt": 0,
+              "precision": 0.0,
+              "recall": null,
+              "tp": 0
+            },
+            "sast": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            },
+            "secret": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            }
+          },
+          "ndcg10": 1.0,
+          "reach_crit": null,
+          "top10": [
+            [
+              "osv",
+              "GHSA-qw6h-vgh9-j6wx",
+              "medium",
+              "unreachable",
+              5.55
+            ]
+          ],
+          "triage_items": 1
+        },
+        "BL-1": {
+          "metrics": {
+            "advisory_backed_fp": 0,
+            "config": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            },
+            "dependency": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            },
+            "distinct_rows_covered": [],
+            "overall": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            },
+            "sast": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            },
+            "secret": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            }
+          },
+          "ndcg10": 0.0,
+          "reach_crit": null,
+          "top10": [],
+          "triage_items": 0
+        },
+        "BL-2": {
+          "metrics": {
+            "advisory_backed_fp": 1,
+            "config": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            },
+            "dependency": {
+              "f1": null,
+              "fn": 0,
+              "fp": 1,
+              "gt": 0,
+              "precision": 0.0,
+              "recall": null,
+              "tp": 0
+            },
+            "distinct_rows_covered": [],
+            "overall": {
+              "f1": null,
+              "fn": 0,
+              "fp": 1,
+              "gt": 0,
+              "precision": 0.0,
+              "recall": null,
+              "tp": 0
+            },
+            "sast": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            },
+            "secret": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            }
+          },
+          "ndcg10": 1.0,
+          "reach_crit": null,
+          "top10": [
+            [
+              "osv",
+              "GHSA-qw6h-vgh9-j6wx",
+              "medium",
+              "unreachable",
+              5.55
+            ]
+          ],
+          "triage_items": 1
+        },
+        "BL-3": {
+          "metrics": {
+            "advisory_backed_fp": 1,
+            "config": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            },
+            "dependency": {
+              "f1": null,
+              "fn": 0,
+              "fp": 1,
+              "gt": 0,
+              "precision": 0.0,
+              "recall": null,
+              "tp": 0
+            },
+            "distinct_rows_covered": [],
+            "overall": {
+              "f1": null,
+              "fn": 0,
+              "fp": 1,
+              "gt": 0,
+              "precision": 0.0,
+              "recall": null,
+              "tp": 0
+            },
+            "sast": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            },
+            "secret": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            }
+          },
+          "ndcg10": 1.0,
+          "reach_crit": null,
+          "top10": [
+            [
+              "osv",
+              "GHSA-qw6h-vgh9-j6wx",
+              "medium",
+              "unreachable",
+              5.55
+            ]
+          ],
+          "triage_items": 1
+        },
+        "BL-4": {
+          "metrics": {
+            "advisory_backed_fp": 1,
+            "config": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            },
+            "dependency": {
+              "f1": null,
+              "fn": 0,
+              "fp": 1,
+              "gt": 0,
+              "precision": 0.0,
+              "recall": null,
+              "tp": 0
+            },
+            "distinct_rows_covered": [],
+            "overall": {
+              "f1": null,
+              "fn": 0,
+              "fp": 1,
+              "gt": 0,
+              "precision": 0.0,
+              "recall": null,
+              "tp": 0
+            },
+            "sast": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            },
+            "secret": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            }
+          },
+          "ndcg10": 1.0,
+          "reach_crit": null,
+          "top10": [
+            [
+              "osv",
+              "GHSA-qw6h-vgh9-j6wx",
+              "medium",
+              "unreachable",
+              5.55
+            ]
+          ],
+          "triage_items": 1
+        },
+        "BL-5/AB-3": {
+          "metrics": {
+            "advisory_backed_fp": 1,
+            "config": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            },
+            "dependency": {
+              "f1": null,
+              "fn": 0,
+              "fp": 1,
+              "gt": 0,
+              "precision": 0.0,
+              "recall": null,
+              "tp": 0
+            },
+            "distinct_rows_covered": [],
+            "overall": {
+              "f1": null,
+              "fn": 0,
+              "fp": 1,
+              "gt": 0,
+              "precision": 0.0,
+              "recall": null,
+              "tp": 0
+            },
+            "sast": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            },
+            "secret": {
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "gt": 0,
+              "precision": null,
+              "recall": null,
+              "tp": 0
+            }
+          },
+          "ndcg10": 1.0,
+          "reach_crit": null,
+          "top10": [
+            [
+              "osv",
+              "GHSA-qw6h-vgh9-j6wx",
+              "medium",
+              "unreachable",
+              5.55
+            ]
+          ],
+          "triage_items": 1
+        }
+      },
+      "dependency_fpr": {
+        "bl2_fp": 1,
+        "bl2_fpr": 1.0,
+        "tn_non_vulnerable_pinned": 0,
+        "vulnscope_fp": 1,
+        "vulnscope_fpr": 1.0
+      },
+      "expected_labelled_triples": [],
+      "labels_vs_live_agree": false,
+      "live_labelled_triples": [],
+      "live_osv_triples": 1,
+      "sbom_packages": 1,
+      "scan_time_baseline_medians_s": {
+        "config": 0.0,
+        "gitleaks": 1.04,
+        "osv": 0.7,
+        "semgrep": 6.02
+      },
+      "scan_time_full_median_s": 7.77,
+      "scan_time_full_range_s": [
+        7.66,
+        7.81
+      ]
+    },
+    "vuln-app": {
+      "ab0_agrees_bl4": true,
+      "configs": {
+        "AB-0": {
+          "metrics": {
+            "advisory_backed_fp": 0,
+            "config": {
+              "f1": 0.8889,
+              "fn": 0,
+              "fp": 1,
+              "gt": 4,
+              "precision": 0.8,
+              "recall": 1.0,
+              "tp": 4
+            },
+            "dependency": {
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "gt": 6,
+              "precision": 1.0,
+              "recall": 1.0,
+              "tp": 6
+            },
+            "distinct_rows_covered": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "overall": {
+              "f1": 0.8889,
+              "fn": 0,
+              "fp": 4,
+              "gt": 16,
+              "precision": 0.8,
+              "recall": 1.0,
+              "tp": 16
+            },
+            "sast": {
+              "f1": 0.7273,
+              "fn": 0,
+              "fp": 3,
+              "gt": 4,
+              "precision": 0.5714,
+              "recall": 1.0,
+              "tp": 4
+            },
+            "secret": {
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "gt": 2,
+              "precision": 1.0,
+              "recall": 1.0,
+              "tp": 2
+            }
+          },
+          "ndcg10": 0.9225,
+          "reach_crit": {
+            "in_top10": 1,
+            "n": 1,
+            "pct": 100.0,
+            "reachable_critical_rows": [
+              2
+            ]
+          },
+          "top10": [
+            [
+              "osv",
+              "GHSA-xvch-5gv4-984h",
+              "critical",
+              "reachable",
+              9.03
+            ],
+            [
+              "semgrep",
+              "vulnscope.eval",
+              "high",
+              "reachable",
+              7.77
+            ],
+            [
+              "semgrep",
+              "javascript.lang.security.audit.code-string-concat.code-string-concat",
+              "high",
+              "possibly-reachable",
+              null
+            ],
+            [
+              "semgrep",
+              "vulnscope.xss-innerhtml",
+              "high",
+              "reachable",
+              7.77
+            ],
+            [
+              "gitleaks",
+              "slack-bot-token",
+              "high",
+              "possibly-reachable",
+              7.22
+            ],
+            [
+              "gitleaks",
+              "private-key",
+              "high",
+              "possibly-reachable",
+              7.22
+            ],
+            [
+              "osv",
+              "GHSA-35jh-r3h4-6jhm",
+              "high",
+              "reachable",
+              7.67
+            ],
+            [
+              "osv",
+              "GHSA-r5fr-rjxr-66jc",
+              "high",
+              "reachable",
+              8.43
+            ],
+            [
+              "semgrep",
+              "config/committed-env",
+              "high",
+              "possibly-reachable",
+              5.87
+            ],
+            [
+              "semgrep",
+              "javascript.express.security.injection.raw-html-format.raw-html-format",
+              "medium",
+              "reachable",
+              6.45
+            ]
+          ],
+          "triage_items": 20
+        },
+        "AB-1": {
+          "metrics": {
+            "advisory_backed_fp": 0,
+            "config": {
+              "f1": 0.8889,
+              "fn": 0,
+              "fp": 1,
+              "gt": 4,
+              "precision": 0.8,
+              "recall": 1.0,
+              "tp": 4
+            },
+            "dependency": {
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "gt": 6,
+              "precision": 1.0,
+              "recall": 1.0,
+              "tp": 6
+            },
+            "distinct_rows_covered": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "overall": {
+              "f1": 0.8889,
+              "fn": 0,
+              "fp": 4,
+              "gt": 16,
+              "precision": 0.8,
+              "recall": 1.0,
+              "tp": 16
+            },
+            "sast": {
+              "f1": 0.7273,
+              "fn": 0,
+              "fp": 3,
+              "gt": 4,
+              "precision": 0.5714,
+              "recall": 1.0,
+              "tp": 4
+            },
+            "secret": {
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "gt": 2,
+              "precision": 1.0,
+              "recall": 1.0,
+              "tp": 2
+            }
+          },
+          "ndcg10": 0.9663,
+          "reach_crit": {
+            "in_top10": 1,
+            "n": 1,
+            "pct": 100.0,
+            "reachable_critical_rows": [
+              2
+            ]
+          },
+          "top10": [
+            [
+              "osv",
+              "GHSA-xvch-5gv4-984h",
+              "critical",
+              "reachable",
+              9.03
+            ],
+            [
+              "osv",
+              "GHSA-r5fr-rjxr-66jc",
+              "high",
+              "reachable",
+              8.43
+            ],
+            [
+              "osv",
+              "GHSA-xxjr-mmjv-4gpg",
+              "medium",
+              "reachable",
+              7.88
+            ],
+            [
+              "semgrep",
+              "vulnscope.eval",
+              "high",
+              "reachable",
+              7.77
+            ],
+            [
+              "semgrep",
+              "vulnscope.xss-innerhtml",
+              "high",
+              "reachable",
+              7.77
+            ],
+            [
+              "osv",
+              "GHSA-35jh-r3h4-6jhm",
+              "high",
+              "reachable",
+              7.67
+            ],
+            [
+              "osv",
+              "GHSA-29mw-wpgm-hmr9",
+              "medium",
+              "reachable",
+              7.45
+            ],
+            [
+              "osv",
+              "GHSA-qw6h-vgh9-j6wx",
+              "medium",
+              "reachable",
+              7.35
+            ],
+            [
+              "semgrep",
+              "javascript.lang.security.audit.code-string-concat.code-string-concat",
+              "high",
+              "possibly-reachable",
+              7.32
+            ],
+            [
+              "gitleaks",
+              "slack-bot-token",
+              "high",
+              "possibly-reachable",
+              7.22
+            ]
+          ],
+          "triage_items": 20
+        },
+        "AB-2": {
+          "metrics": {
+            "advisory_backed_fp": 0,
+            "config": {
+              "f1": 0.8889,
+              "fn": 0,
+              "fp": 1,
+              "gt": 4,
+              "precision": 0.8,
+              "recall": 1.0,
+              "tp": 4
+            },
+            "dependency": {
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "gt": 6,
+              "precision": 1.0,
+              "recall": 1.0,
+              "tp": 6
+            },
+            "distinct_rows_covered": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "overall": {
+              "f1": 0.9412,
+              "fn": 0,
+              "fp": 2,
+              "gt": 16,
+              "precision": 0.8889,
+              "recall": 1.0,
+              "tp": 16
+            },
+            "sast": {
+              "f1": 0.8889,
+              "fn": 0,
+              "fp": 1,
+              "gt": 4,
+              "precision": 0.8,
+              "recall": 1.0,
+              "tp": 4
+            },
+            "secret": {
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "gt": 2,
+              "precision": 1.0,
+              "recall": 1.0,
+              "tp": 2
+            }
+          },
+          "ndcg10": 0.9107,
+          "reach_crit": {
+            "in_top10": 1,
+            "n": 1,
+            "pct": 100.0,
+            "reachable_critical_rows": [
+              2
+            ]
+          },
+          "top10": [
+            [
+              "osv",
+              "GHSA-xvch-5gv4-984h",
+              "critical",
+              "reachable",
+              9.03
+            ],
+            [
+              "gitleaks",
+              "private-key",
+              "high",
+              "possibly-reachable",
+              7.22
+            ],
+            [
+              "gitleaks",
+              "slack-bot-token",
+              "high",
+              "possibly-reachable",
+              7.22
+            ],
+            [
+              "semgrep",
+              "vulnscope.eval",
+              "high",
+              "reachable",
+              7.77
+            ],
+            [
+              "semgrep",
+              "vulnscope.xss-innerhtml",
+              "high",
+              "reachable",
+              7.77
+            ],
+            [
+              "osv",
+              "GHSA-35jh-r3h4-6jhm",
+              "high",
+              "reachable",
+              7.67
+            ],
+            [
+              "osv",
+              "GHSA-r5fr-rjxr-66jc",
+              "high",
+              "reachable",
+              8.43
+            ],
+            [
+              "semgrep",
+              "config/committed-env",
+              "high",
+              "possibly-reachable",
+              5.87
+            ],
+            [
+              "semgrep",
+              "javascript.express.security.injection.raw-html-format.raw-html-format",
+              "medium",
+              "reachable",
+              6.45
+            ],
+            [
+              "semgrep",
+              "vulnscope.weak-crypto",
+              "medium",
+              "reachable",
+              6.45
+            ]
+          ],
+          "triage_items": 18
+        },
+        "AB-3": {
+          "metrics": {
+            "advisory_backed_fp": 0,
+            "config": {
+              "f1": 0.8889,
+              "fn": 0,
+              "fp": 1,
+              "gt": 4,
+              "precision": 0.8,
+              "recall": 1.0,
+              "tp": 4
+            },
+            "dependency": {
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "gt": 6,
+              "precision": 1.0,
+              "recall": 1.0,
+              "tp": 6
+            },
+            "distinct_rows_covered": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "overall": {
+              "f1": 0.9412,
+              "fn": 0,
+              "fp": 2,
+              "gt": 16,
+              "precision": 0.8889,
+              "recall": 1.0,
+              "tp": 16
+            },
+            "sast": {
+              "f1": 0.8889,
+              "fn": 0,
+              "fp": 1,
+              "gt": 4,
+              "precision": 0.8,
+              "recall": 1.0,
+              "tp": 4
+            },
+            "secret": {
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "gt": 2,
+              "precision": 1.0,
+              "recall": 1.0,
+              "tp": 2
+            }
+          },
+          "ndcg10": 0.9663,
+          "reach_crit": {
+            "in_top10": 1,
+            "n": 1,
+            "pct": 100.0,
+            "reachable_critical_rows": [
+              2
+            ]
+          },
+          "top10": [
+            [
+              "osv",
+              "GHSA-xvch-5gv4-984h",
+              "critical",
+              "reachable",
+              9.03
+            ],
+            [
+              "osv",
+              "GHSA-r5fr-rjxr-66jc",
+              "high",
+              "reachable",
+              8.43
+            ],
+            [
+              "osv",
+              "GHSA-xxjr-mmjv-4gpg",
+              "medium",
+              "reachable",
+              7.88
+            ],
+            [
+              "semgrep",
+              "vulnscope.eval",
+              "high",
+              "reachable",
+              7.77
+            ],
+            [
+              "semgrep",
+              "vulnscope.xss-innerhtml",
+              "high",
+              "reachable",
+              7.77
+            ],
+            [
+              "osv",
+              "GHSA-35jh-r3h4-6jhm",
+              "high",
+              "reachable",
+              7.67
+            ],
+            [
+              "osv",
+              "GHSA-29mw-wpgm-hmr9",
+              "medium",
+              "reachable",
+              7.45
+            ],
+            [
+              "osv",
+              "GHSA-qw6h-vgh9-j6wx",
+              "medium",
+              "reachable",
+              7.35
+            ],
+            [
+              "gitleaks",
+              "slack-bot-token",
+              "high",
+              "possibly-reachable",
+              7.22
+            ],
+            [
+              "gitleaks",
+              "private-key",
+              "high",
+              "possibly-reachable",
+              7.22
+            ]
+          ],
+          "triage_items": 18
+        },
+        "BL-1": {
+          "metrics": {
+            "advisory_backed_fp": 0,
+            "config": {
+              "f1": null,
+              "fn": 4,
+              "fp": 0,
+              "gt": 4,
+              "precision": null,
+              "recall": 0.0,
+              "tp": 0
+            },
+            "dependency": {
+              "f1": null,
+              "fn": 6,
+              "fp": 0,
+              "gt": 6,
+              "precision": null,
+              "recall": 0.0,
+              "tp": 0
+            },
+            "distinct_rows_covered": [
+              3,
+              4,
+              5,
+              6
+            ],
+            "overall": {
+              "f1": 0.3478,
+              "fn": 12,
+              "fp": 3,
+              "gt": 16,
+              "precision": 0.5714,
+              "recall": 0.25,
+              "tp": 4
+            },
+            "sast": {
+              "f1": 0.7273,
+              "fn": 0,
+              "fp": 3,
+              "gt": 4,
+              "precision": 0.5714,
+              "recall": 1.0,
+              "tp": 4
+            },
+            "secret": {
+              "f1": null,
+              "fn": 2,
+              "fp": 0,
+              "gt": 2,
+              "precision": null,
+              "recall": 0.0,
+              "tp": 0
+            }
+          },
+          "ndcg10": 0.9617,
+          "reach_crit": {
+            "in_top10": 0,
+            "n": 1,
+            "pct": 0.0,
+            "reachable_critical_rows": [
+              2
+            ]
+          },
+          "top10": [
+            [
+              "semgrep",
+              "vulnscope.eval",
+              "high",
+              "reachable",
+              7.77
+            ],
+            [
+              "semgrep",
+              "javascript.lang.security.audit.code-string-concat.code-string-concat",
+              "high",
+              "possibly-reachable",
+              null
+            ],
+            [
+              "semgrep",
+              "vulnscope.xss-innerhtml",
+              "high",
+              "reachable",
+              7.77
+            ],
+            [
+              "semgrep",
+              "javascript.express.security.injection.raw-html-format.raw-html-format",
+              "medium",
+              "reachable",
+              6.45
+            ],
+            [
+              "semgrep",
+              "javascript.express.security.audit.xss.direct-response-write.direct-response-write",
+              "medium",
+              "possibly-reachable",
+              null
+            ],
+            [
+              "semgrep",
+              "vulnscope.weak-crypto",
+              "medium",
+              "reachable",
+              6.45
+            ],
+            [
+              "semgrep",
+              "vulnscope.command-injection",
+              "medium",
+              "reachable",
+              6.9
+            ]
+          ],
+          "triage_items": 7
+        },
+        "BL-2": {
+          "metrics": {
+            "advisory_backed_fp": 0,
+            "config": {
+              "f1": null,
+              "fn": 4,
+              "fp": 0,
+              "gt": 4,
+              "precision": null,
+              "recall": 0.0,
+              "tp": 0
+            },
+            "dependency": {
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "gt": 6,
+              "precision": 1.0,
+              "recall": 1.0,
+              "tp": 6
+            },
+            "distinct_rows_covered": [
+              1,
+              2
+            ],
+            "overall": {
+              "f1": 0.5455,
+              "fn": 10,
+              "fp": 0,
+              "gt": 16,
+              "precision": 1.0,
+              "recall": 0.375,
+              "tp": 6
+            },
+            "sast": {
+              "f1": null,
+              "fn": 4,
+              "fp": 0,
+              "gt": 4,
+              "precision": null,
+              "recall": 0.0,
+              "tp": 0
+            },
+            "secret": {
+              "f1": null,
+              "fn": 2,
+              "fp": 0,
+              "gt": 2,
+              "precision": null,
+              "recall": 0.0,
+              "tp": 0
+            }
+          },
+          "ndcg10": 1.0,
+          "reach_crit": {
+            "in_top10": 1,
+            "n": 1,
+            "pct": 100.0,
+            "reachable_critical_rows": [
+              2
+            ]
+          },
+          "top10": [
+            [
+              "osv",
+              "GHSA-xvch-5gv4-984h",
+              "critical",
+              "reachable",
+              9.03
+            ],
+            [
+              "osv",
+              "GHSA-35jh-r3h4-6jhm",
+              "high",
+              "reachable",
+              7.67
+            ],
+            [
+              "osv",
+              "GHSA-r5fr-rjxr-66jc",
+              "high",
+              "reachable",
+              8.43
+            ],
+            [
+              "osv",
+              "GHSA-qw6h-vgh9-j6wx",
+              "medium",
+              "reachable",
+              7.35
+            ],
+            [
+              "osv",
+              "GHSA-29mw-wpgm-hmr9",
+              "medium",
+              "reachable",
+              7.45
+            ],
+            [
+              "osv",
+              "GHSA-xxjr-mmjv-4gpg",
+              "medium",
+              "reachable",
+              7.88
+            ]
+          ],
+          "triage_items": 6
+        },
+        "BL-3": {
+          "metrics": {
+            "advisory_backed_fp": 0,
+            "config": {
+              "f1": null,
+              "fn": 4,
+              "fp": 0,
+              "gt": 4,
+              "precision": null,
+              "recall": 0.0,
+              "tp": 0
+            },
+            "dependency": {
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "gt": 6,
+              "precision": 1.0,
+              "recall": 1.0,
+              "tp": 6
+            },
+            "distinct_rows_covered": [
+              1,
+              2
+            ],
+            "overall": {
+              "f1": 0.5455,
+              "fn": 10,
+              "fp": 0,
+              "gt": 16,
+              "precision": 1.0,
+              "recall": 0.375,
+              "tp": 6
+            },
+            "sast": {
+              "f1": null,
+              "fn": 4,
+              "fp": 0,
+              "gt": 4,
+              "precision": null,
+              "recall": 0.0,
+              "tp": 0
+            },
+            "secret": {
+              "f1": null,
+              "fn": 2,
+              "fp": 0,
+              "gt": 2,
+              "precision": null,
+              "recall": 0.0,
+              "tp": 0
+            }
+          },
+          "ndcg10": 1.0,
+          "reach_crit": {
+            "in_top10": 1,
+            "n": 1,
+            "pct": 100.0,
+            "reachable_critical_rows": [
+              2
+            ]
+          },
+          "top10": [
+            [
+              "osv",
+              "GHSA-xvch-5gv4-984h",
+              "critical",
+              "reachable",
+              9.03
+            ],
+            [
+              "osv",
+              "GHSA-35jh-r3h4-6jhm",
+              "high",
+              "reachable",
+              7.67
+            ],
+            [
+              "osv",
+              "GHSA-r5fr-rjxr-66jc",
+              "high",
+              "reachable",
+              8.43
+            ],
+            [
+              "osv",
+              "GHSA-qw6h-vgh9-j6wx",
+              "medium",
+              "reachable",
+              7.35
+            ],
+            [
+              "osv",
+              "GHSA-29mw-wpgm-hmr9",
+              "medium",
+              "reachable",
+              7.45
+            ],
+            [
+              "osv",
+              "GHSA-xxjr-mmjv-4gpg",
+              "medium",
+              "reachable",
+              7.88
+            ]
+          ],
+          "triage_items": 6
+        },
+        "BL-4": {
+          "metrics": {
+            "advisory_backed_fp": 0,
+            "config": {
+              "f1": 0.8889,
+              "fn": 0,
+              "fp": 1,
+              "gt": 4,
+              "precision": 0.8,
+              "recall": 1.0,
+              "tp": 4
+            },
+            "dependency": {
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "gt": 6,
+              "precision": 1.0,
+              "recall": 1.0,
+              "tp": 6
+            },
+            "distinct_rows_covered": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "overall": {
+              "f1": 0.8889,
+              "fn": 0,
+              "fp": 4,
+              "gt": 16,
+              "precision": 0.8,
+              "recall": 1.0,
+              "tp": 16
+            },
+            "sast": {
+              "f1": 0.7273,
+              "fn": 0,
+              "fp": 3,
+              "gt": 4,
+              "precision": 0.5714,
+              "recall": 1.0,
+              "tp": 4
+            },
+            "secret": {
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "gt": 2,
+              "precision": 1.0,
+              "recall": 1.0,
+              "tp": 2
+            }
+          },
+          "ndcg10": 0.9225,
+          "reach_crit": {
+            "in_top10": 1,
+            "n": 1,
+            "pct": 100.0,
+            "reachable_critical_rows": [
+              2
+            ]
+          },
+          "top10": [
+            [
+              "osv",
+              "GHSA-xvch-5gv4-984h",
+              "critical",
+              "reachable",
+              9.03
+            ],
+            [
+              "semgrep",
+              "vulnscope.eval",
+              "high",
+              "reachable",
+              7.77
+            ],
+            [
+              "semgrep",
+              "javascript.lang.security.audit.code-string-concat.code-string-concat",
+              "high",
+              "possibly-reachable",
+              null
+            ],
+            [
+              "semgrep",
+              "vulnscope.xss-innerhtml",
+              "high",
+              "reachable",
+              7.77
+            ],
+            [
+              "gitleaks",
+              "private-key",
+              "high",
+              "possibly-reachable",
+              7.22
+            ],
+            [
+              "gitleaks",
+              "slack-bot-token",
+              "high",
+              "possibly-reachable",
+              7.22
+            ],
+            [
+              "osv",
+              "GHSA-35jh-r3h4-6jhm",
+              "high",
+              "reachable",
+              7.67
+            ],
+            [
+              "osv",
+              "GHSA-r5fr-rjxr-66jc",
+              "high",
+              "reachable",
+              8.43
+            ],
+            [
+              "semgrep",
+              "config/committed-env",
+              "high",
+              "possibly-reachable",
+              5.87
+            ],
+            [
+              "semgrep",
+              "javascript.express.security.injection.raw-html-format.raw-html-format",
+              "medium",
+              "reachable",
+              6.45
+            ]
+          ],
+          "triage_items": 20
+        },
+        "BL-5/AB-3": {
+          "metrics": {
+            "advisory_backed_fp": 0,
+            "config": {
+              "f1": 0.8889,
+              "fn": 0,
+              "fp": 1,
+              "gt": 4,
+              "precision": 0.8,
+              "recall": 1.0,
+              "tp": 4
+            },
+            "dependency": {
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "gt": 6,
+              "precision": 1.0,
+              "recall": 1.0,
+              "tp": 6
+            },
+            "distinct_rows_covered": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "overall": {
+              "f1": 0.9412,
+              "fn": 0,
+              "fp": 2,
+              "gt": 16,
+              "precision": 0.8889,
+              "recall": 1.0,
+              "tp": 16
+            },
+            "sast": {
+              "f1": 0.8889,
+              "fn": 0,
+              "fp": 1,
+              "gt": 4,
+              "precision": 0.8,
+              "recall": 1.0,
+              "tp": 4
+            },
+            "secret": {
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "gt": 2,
+              "precision": 1.0,
+              "recall": 1.0,
+              "tp": 2
+            }
+          },
+          "ndcg10": 0.9663,
+          "reach_crit": {
+            "in_top10": 1,
+            "n": 1,
+            "pct": 100.0,
+            "reachable_critical_rows": [
+              2
+            ]
+          },
+          "top10": [
+            [
+              "osv",
+              "GHSA-xvch-5gv4-984h",
+              "critical",
+              "reachable",
+              9.03
+            ],
+            [
+              "osv",
+              "GHSA-r5fr-rjxr-66jc",
+              "high",
+              "reachable",
+              8.43
+            ],
+            [
+              "osv",
+              "GHSA-xxjr-mmjv-4gpg",
+              "medium",
+              "reachable",
+              7.88
+            ],
+            [
+              "semgrep",
+              "vulnscope.eval",
+              "high",
+              "reachable",
+              7.77
+            ],
+            [
+              "semgrep",
+              "vulnscope.xss-innerhtml",
+              "high",
+              "reachable",
+              7.77
+            ],
+            [
+              "osv",
+              "GHSA-35jh-r3h4-6jhm",
+              "high",
+              "reachable",
+              7.67
+            ],
+            [
+              "osv",
+              "GHSA-29mw-wpgm-hmr9",
+              "medium",
+              "reachable",
+              7.45
+            ],
+            [
+              "osv",
+              "GHSA-qw6h-vgh9-j6wx",
+              "medium",
+              "reachable",
+              7.35
+            ],
+            [
+              "gitleaks",
+              "private-key",
+              "high",
+              "possibly-reachable",
+              7.22
+            ],
+            [
+              "gitleaks",
+              "slack-bot-token",
+              "high",
+              "possibly-reachable",
+              7.22
+            ]
+          ],
+          "triage_items": 18
+        }
+      },
+      "dependency_fpr": {
+        "bl2_fp": 0,
+        "bl2_fpr": 0.0,
+        "tn_non_vulnerable_pinned": 1,
+        "vulnscope_fp": 0,
+        "vulnscope_fpr": 0.0
+      },
+      "expected_labelled_triples": [
+        [
+          "lodash",
+          "4.17.20",
+          "CVE-2020-28500"
+        ],
+        [
+          "lodash",
+          "4.17.20",
+          "CVE-2021-23337"
+        ],
+        [
+          "lodash",
+          "4.17.20",
+          "CVE-2025-13465"
+        ],
+        [
+          "lodash",
+          "4.17.20",
+          "CVE-2026-4800"
+        ],
+        [
+          "minimist",
+          "1.2.5",
+          "CVE-2021-44906"
+        ]
+      ],
+      "labels_vs_live_agree": true,
+      "live_labelled_triples": [
+        [
+          "lodash",
+          "4.17.20",
+          "CVE-2020-28500"
+        ],
+        [
+          "lodash",
+          "4.17.20",
+          "CVE-2021-23337"
+        ],
+        [
+          "lodash",
+          "4.17.20",
+          "CVE-2025-13465"
+        ],
+        [
+          "lodash",
+          "4.17.20",
+          "CVE-2026-4800"
+        ],
+        [
+          "minimist",
+          "1.2.5",
+          "CVE-2021-44906"
+        ]
+      ],
+      "live_osv_triples": 6,
+      "sbom_packages": 4,
+      "scan_time_baseline_medians_s": {
+        "config": 0.0,
+        "gitleaks": 0.99,
+        "osv": 1.59,
+        "semgrep": 6.29
+      },
+      "scan_time_full_median_s": 9.04,
+      "scan_time_full_range_s": [
+        8.63,
+        12.2
+      ]
+    }
+  },
+  "snapshot_date": "2026-11-26"
+}

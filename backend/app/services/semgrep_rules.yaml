@@ -1,0 +1,69 @@
+# RiskScope vendored Semgrep ruleset v1.0 (pinned, 2026-11-26).
+#
+# These rules run alongside the Semgrep registry ruleset `p/javascript`
+# (see semgrep_scanner.py). They exist because the registry ruleset is
+# fetched from semgrep.dev at scan time and its audit-mode rules do not
+# deterministically fire on the small seeded fixtures used by the test
+# suite and the Phase 6 evaluation. Every rule here is a plain, reviewable
+# pattern over JavaScript/TypeScript source; no rule executes code.
+#
+# Rule ids are namespaced `riskscope/*` so their origin is unambiguous in
+# findings. Severities are set explicitly in metadata (see
+# semgrep_severity_to_band in scanners.py).
+rules:
+  - id: riskscope.eval
+    pattern-either:
+      - pattern: eval($X)
+      - pattern: |
+          $F = new Function(...)
+    message: "Dynamic code execution with eval() / new Function() — attacker-controlled input here leads to remote code execution."
+    languages: [javascript, typescript]
+    severity: ERROR
+    metadata:
+      category: security
+      riskscope_severity: high
+      cwe: "CWE-94: Improper Control of Generation of Code ('Code Injection')"
+
+  - id: riskscope.xss-innerhtml
+    pattern-either:
+      - pattern: $EL.innerHTML = $X
+      - pattern: $EL.outerHTML = $X
+      - pattern: document.write($X)
+      - pattern: document.writeln($X)
+    message: "Unsanitised HTML sink (innerHTML / document.write) — attacker-controlled data here leads to cross-site scripting (XSS)."
+    languages: [javascript, typescript]
+    severity: ERROR
+    metadata:
+      category: security
+      riskscope_severity: high
+      cwe: "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')"
+
+  - id: riskscope.weak-crypto
+    pattern-either:
+      - pattern: crypto.createHash("md5")
+      - pattern: crypto.createHash('md5')
+      - pattern: crypto.createHash("sha1")
+      - pattern: crypto.createHash('sha1')
+    message: "Weak hash algorithm (MD5/SHA-1) — unsuitable for passwords or integrity checks."
+    languages: [javascript, typescript]
+    severity: WARNING
+    metadata:
+      category: security
+      riskscope_severity: medium
+      cwe: "CWE-327: Use of a Broken or Risky Cryptographic Algorithm"
+
+  - id: riskscope.command-injection
+    pattern-either:
+      - pattern: |
+          $CP.exec($X, ...)
+      - pattern: |
+          $CP.execSync($X, ...)
+      - pattern: |
+          $CP.spawn($X, ...)
+    message: "Shell command execution (child_process exec/spawn) — if the command string contains user input, this is command injection. Review the data flow before dismissing."
+    languages: [javascript, typescript]
+    severity: WARNING
+    metadata:
+      category: security
+      riskscope_severity: medium
+      cwe: "CWE-78: Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')"

@@ -1,0 +1,1 @@
+# Placeholder so Docker COPY tools ./tools succeeds when local gitleaks binary is absent.

@@ -1,0 +1,18 @@
+[
+  {
+    "category": "dependency",
+    "cve": "CVE-2024-43796",
+    "file_path": "package.json",
+    "line_end": null,
+    "line_start": null,
+    "package_name": "express",
+    "package_version": "4.19.2",
+    "reachability": null,
+    "risk_band": null,
+    "risk_score": null,
+    "rule_id": "GHSA-qw6h-vgh9-j6wx",
+    "scanner": "osv",
+    "severity": "medium",
+    "vuln_id": "GHSA-qw6h-vgh9-j6wx"
+  }
+]

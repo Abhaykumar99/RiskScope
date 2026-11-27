@@ -1,0 +1,32 @@
+fastapi==0.115.6
+uvicorn==0.32.1
+sqlalchemy==2.0.36
+alembic==1.14.0
+psycopg[binary]==3.2.4
+pydantic==2.14.4
+pydantic-settings==2.7.0
+PyJWT==2.15.1
+argon2-cffi==23.1.0
+celery==5.4.0
+kombu==5.4.2
+redis==5.2.1
+cryptography==50.0.2
+httpx==0.28.1
+python-multipart==0.0.31
+email-validator==2.2.0
+# --- Phase 2 scanners / Phase 4 reports (pinned 2026-11-26, verified on VM) ---
+# semgrep 1.187.0 requires pyjwt>=2.15.0 (via its `mcp` dependency, which
+# also needs pydantic>=2.11.0) — so PyJWT and pydantic are pinned at the
+# versions semgrep's tree resolves to (2.15.1 / 2.14.4), NOT at the Phase 1
+# values (2.10.1 / 2.10.4). A clean `pip install -r requirements.txt` was
+# verified 2026-11-26 (Phase 5): it resolves, and `pip check` is clean.
+# starlette is pinned to 0.41.3 for FastAPI 0.115.6 (<0.42); a clean install
+# resolves sse-starlette to 3.0.3, which accepts it. (The dev venv's
+# sse-starlette 3.7.1, left over from an earlier semgrep install, wants
+# starlette>=0.49.1 — only semgrep's app-server path, not the CLI scan path.)
+starlette==0.41.3
+semgrep==1.187.0
+reportlab==5.1.2
+# gitleaks is NOT a pip package: binary v8.24.3 lives in backend/tools/
+# (downloaded from github.com/gitleaks/gitleaks/releases) and is fetched
+# in backend/Dockerfile at image build time. See docs/PHASE2_REPORT.md.

@@ -1,0 +1,500 @@
+{
+  "ablations": {
+    "clean-app": {
+      "AB-0": {
+        "findings": 0,
+        "merged": null,
+        "scan_id": "3f48f353-f810-4fcb-9a98-aad7828db9c5"
+      },
+      "AB-1": {
+        "findings": 0,
+        "merged": null,
+        "scan_id": "a24ca159-a29f-4dad-a5af-f4cd760fd6ba"
+      },
+      "AB-2": {
+        "findings": 0,
+        "merged": {
+          "groups": 0,
+          "merged_findings": 0
+        },
+        "scan_id": "313523b8-b13e-4111-a447-d14808e2d6fb"
+      },
+      "AB-3": {
+        "findings": 0,
+        "merged": {
+          "groups": 0,
+          "merged_findings": 0
+        },
+        "scan_id": "07b23f94-9363-472b-bf4a-05132f06b3c7"
+      }
+    },
+    "node-app": {
+      "AB-0": {
+        "findings": 1,
+        "merged": null,
+        "scan_id": "30730295-88f5-44af-8784-bd87f43b15c1"
+      },
+      "AB-1": {
+        "findings": 1,
+        "merged": null,
+        "scan_id": "899f84ab-d800-40b5-a9dc-10a60cf1b025"
+      },
+      "AB-2": {
+        "findings": 1,
+        "merged": {
+          "groups": 0,
+          "merged_findings": 0
+        },
+        "scan_id": "8101db94-d6e8-4f29-9202-0396b0727720"
+      },
+      "AB-3": {
+        "findings": 1,
+        "merged": {
+          "groups": 0,
+          "merged_findings": 0
+        },
+        "scan_id": "ef13d6bf-3d92-4b25-a562-164cd07a0c9c"
+      }
+    },
+    "vuln-app": {
+      "AB-0": {
+        "findings": 20,
+        "merged": null,
+        "scan_id": "e5dff242-19b9-42ce-a3cf-c9d41a11620a"
+      },
+      "AB-1": {
+        "findings": 20,
+        "merged": null,
+        "scan_id": "66fbe3f4-1cf2-4a30-a842-7619f581df39"
+      },
+      "AB-2": {
+        "findings": 18,
+        "merged": {
+          "groups": 2,
+          "merged_findings": 2
+        },
+        "scan_id": "23ee9f3f-de33-4c6b-852f-b4f2400e570f"
+      },
+      "AB-3": {
+        "findings": 18,
+        "merged": {
+          "groups": 2,
+          "merged_findings": 2
+        },
+        "scan_id": "afbf0df8-fac5-4fb6-8209-91adde71300d"
+      }
+    }
+  },
+  "baselines": {
+    "clean-app": {
+      "config": {
+        "durations_seconds": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "finding_counts": [
+          0,
+          0,
+          0
+        ],
+        "median_seconds": 0.0,
+        "notes": null,
+        "status": "completed",
+        "version": "vulnscope-config-1.0"
+      },
+      "gitleaks": {
+        "durations_seconds": [
+          0.99,
+          1.05,
+          1.0
+        ],
+        "finding_counts": [
+          0,
+          0,
+          0
+        ],
+        "median_seconds": 1.0,
+        "notes": "history=no (ZIP tree only)",
+        "status": "completed",
+        "version": "8.24.3"
+      },
+      "osv": {
+        "durations_seconds": [
+          0.51,
+          0.48,
+          0.47
+        ],
+        "finding_counts": [
+          0,
+          0,
+          0
+        ],
+        "median_seconds": 0.48,
+        "notes": "Lockfile package-lock.json: 1 pinned versions",
+        "status": "completed",
+        "version": "api.osv.dev/v1"
+      },
+      "semgrep": {
+        "durations_seconds": [
+          6.55,
+          5.8,
+          6.27
+        ],
+        "finding_counts": [
+          0,
+          0,
+          0
+        ],
+        "median_seconds": 6.27,
+        "notes": "registry p/javascript (fetched at scan time) + vulnscope-js-1.0 (vendored)",
+        "status": "completed",
+        "version": "1.187.0"
+      }
+    },
+    "node-app": {
+      "config": {
+        "durations_seconds": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "finding_counts": [
+          0,
+          0,
+          0
+        ],
+        "median_seconds": 0.0,
+        "notes": null,
+        "status": "completed",
+        "version": "vulnscope-config-1.0"
+      },
+      "gitleaks": {
+        "durations_seconds": [
+          1.04,
+          1.02,
+          1.06
+        ],
+        "finding_counts": [
+          0,
+          0,
+          0
+        ],
+        "median_seconds": 1.04,
+        "notes": "history=no (ZIP tree only)",
+        "status": "completed",
+        "version": "8.24.3"
+      },
+      "osv": {
+        "durations_seconds": [
+          0.67,
+          1.03,
+          0.7
+        ],
+        "finding_counts": [
+          1,
+          1,
+          1
+        ],
+        "median_seconds": 0.7,
+        "notes": "No lockfile found; versions taken from package.json ranges",
+        "status": "completed",
+        "version": "api.osv.dev/v1"
+      },
+      "semgrep": {
+        "durations_seconds": [
+          6.02,
+          5.71,
+          6.46
+        ],
+        "finding_counts": [
+          0,
+          0,
+          0
+        ],
+        "median_seconds": 6.02,
+        "notes": "registry p/javascript (fetched at scan time) + vulnscope-js-1.0 (vendored)",
+        "status": "completed",
+        "version": "1.187.0"
+      }
+    },
+    "vuln-app": {
+      "config": {
+        "durations_seconds": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "finding_counts": [
+          5,
+          5,
+          5
+        ],
+        "median_seconds": 0.0,
+        "notes": null,
+        "status": "completed",
+        "version": "vulnscope-config-1.0"
+      },
+      "gitleaks": {
+        "durations_seconds": [
+          0.97,
+          0.99,
+          1.01
+        ],
+        "finding_counts": [
+          2,
+          2,
+          2
+        ],
+        "median_seconds": 0.99,
+        "notes": "history=no (ZIP tree only)",
+        "status": "completed",
+        "version": "8.24.3"
+      },
+      "osv": {
+        "durations_seconds": [
+          1.13,
+          2.09,
+          1.59
+        ],
+        "finding_counts": [
+          6,
+          6,
+          6
+        ],
+        "median_seconds": 1.59,
+        "notes": "Lockfile package-lock.json: 4 pinned versions",
+        "status": "completed",
+        "version": "api.osv.dev/v1"
+      },
+      "semgrep": {
+        "durations_seconds": [
+          6.75,
+          6.29,
+          6.05
+        ],
+        "finding_counts": [
+          7,
+          7,
+          7
+        ],
+        "median_seconds": 6.29,
+        "notes": "registry p/javascript (fetched at scan time) + vulnscope-js-1.0 (vendored)",
+        "status": "completed",
+        "version": "1.187.0"
+      }
+    }
+  },
+  "environment": {
+    "date_ist": "2026-11-26 21:33 UTC",
+    "date_utc": "2026-11-26",
+    "gitleaks": "8.24.3",
+    "machine": "Linux 7.0.0-44-generic x86_64",
+    "node": "v24.22.1",
+    "python": "3.12.3",
+    "semgrep": "1.187.0"
+  },
+  "repos": {
+    "clean-app": {
+      "runs": [
+        {
+          "by_scanner": {},
+          "by_severity": {},
+          "duration_seconds": 7.14,
+          "error_message": null,
+          "findings": 0,
+          "run": 1,
+          "scan_id": "ccd3b2bd-c310-4636-8950-d2c17f1c1c6b",
+          "scanner_versions": {
+            "config": "vulnscope-config-1.0",
+            "gitleaks": "8.24.3",
+            "ingest": "1.0.0",
+            "osv": "api.osv.dev/v1",
+            "semgrep": "1.187.0"
+          },
+          "status": "completed"
+        },
+        {
+          "by_scanner": {},
+          "by_severity": {},
+          "duration_seconds": 7.57,
+          "error_message": null,
+          "findings": 0,
+          "run": 2,
+          "scan_id": "9bdb3bb3-5eb2-460d-962a-ed8a9a5b0e29",
+          "scanner_versions": {
+            "config": "vulnscope-config-1.0",
+            "gitleaks": "8.24.3",
+            "ingest": "1.0.0",
+            "osv": "api.osv.dev/v1",
+            "semgrep": "1.187.0"
+          },
+          "status": "completed"
+        },
+        {
+          "by_scanner": {},
+          "by_severity": {},
+          "duration_seconds": 7.23,
+          "error_message": null,
+          "findings": 0,
+          "run": 3,
+          "scan_id": "4efe9aa1-5327-4154-9c77-42df8603e717",
+          "scanner_versions": {
+            "config": "vulnscope-config-1.0",
+            "gitleaks": "8.24.3",
+            "ingest": "1.0.0",
+            "osv": "api.osv.dev/v1",
+            "semgrep": "1.187.0"
+          },
+          "status": "completed"
+        }
+      ]
+    },
+    "node-app": {
+      "runs": [
+        {
+          "by_scanner": {
+            "osv": 1
+          },
+          "by_severity": {
+            "medium": 1
+          },
+          "duration_seconds": 7.81,
+          "error_message": null,
+          "findings": 1,
+          "run": 1,
+          "scan_id": "de0c5ebe-84a9-4e70-8bf7-67f6eff84a49",
+          "scanner_versions": {
+            "config": "vulnscope-config-1.0",
+            "gitleaks": "8.24.3",
+            "ingest": "1.0.0",
+            "osv": "api.osv.dev/v1",
+            "semgrep": "1.187.0"
+          },
+          "status": "completed"
+        },
+        {
+          "by_scanner": {
+            "osv": 1
+          },
+          "by_severity": {
+            "medium": 1
+          },
+          "duration_seconds": 7.77,
+          "error_message": null,
+          "findings": 1,
+          "run": 2,
+          "scan_id": "16ec1a2e-e516-4bb8-a2ad-ba4cad5431c9",
+          "scanner_versions": {
+            "config": "vulnscope-config-1.0",
+            "gitleaks": "8.24.3",
+            "ingest": "1.0.0",
+            "osv": "api.osv.dev/v1",
+            "semgrep": "1.187.0"
+          },
+          "status": "completed"
+        },
+        {
+          "by_scanner": {
+            "osv": 1
+          },
+          "by_severity": {
+            "medium": 1
+          },
+          "duration_seconds": 7.66,
+          "error_message": null,
+          "findings": 1,
+          "run": 3,
+          "scan_id": "e92ef4f2-1d8b-432c-b78f-f878471abba0",
+          "scanner_versions": {
+            "config": "vulnscope-config-1.0",
+            "gitleaks": "8.24.3",
+            "ingest": "1.0.0",
+            "osv": "api.osv.dev/v1",
+            "semgrep": "1.187.0"
+          },
+          "status": "completed"
+        }
+      ]
+    },
+    "vuln-app": {
+      "runs": [
+        {
+          "by_scanner": {
+            "gitleaks": 2,
+            "osv": 6,
+            "semgrep": 10
+          },
+          "by_severity": {
+            "critical": 1,
+            "high": 7,
+            "medium": 10
+          },
+          "duration_seconds": 12.2,
+          "error_message": null,
+          "findings": 18,
+          "run": 1,
+          "scan_id": "ca0aa251-6bfa-4744-84f4-884e2b129c90",
+          "scanner_versions": {
+            "config": "vulnscope-config-1.0",
+            "gitleaks": "8.24.3",
+            "ingest": "1.0.0",
+            "osv": "api.osv.dev/v1",
+            "semgrep": "1.187.0"
+          },
+          "status": "completed"
+        },
+        {
+          "by_scanner": {
+            "gitleaks": 2,
+            "osv": 6,
+            "semgrep": 10
+          },
+          "by_severity": {
+            "critical": 1,
+            "high": 7,
+            "medium": 10
+          },
+          "duration_seconds": 8.63,
+          "error_message": null,
+          "findings": 18,
+          "run": 2,
+          "scan_id": "7477f2c0-eb45-4c52-a291-a08238e04b35",
+          "scanner_versions": {
+            "config": "vulnscope-config-1.0",
+            "gitleaks": "8.24.3",
+            "ingest": "1.0.0",
+            "osv": "api.osv.dev/v1",
+            "semgrep": "1.187.0"
+          },
+          "status": "completed"
+        },
+        {
+          "by_scanner": {
+            "gitleaks": 2,
+            "osv": 6,
+            "semgrep": 10
+          },
+          "by_severity": {
+            "critical": 1,
+            "high": 7,
+            "medium": 10
+          },
+          "duration_seconds": 9.04,
+          "error_message": null,
+          "findings": 18,
+          "run": 3,
+          "scan_id": "1b7d9b0c-fdeb-4420-b015-8c896bd7bd1d",
+          "scanner_versions": {
+            "config": "vulnscope-config-1.0",
+            "gitleaks": "8.24.3",
+            "ingest": "1.0.0",
+            "osv": "api.osv.dev/v1",
+            "semgrep": "1.187.0"
+          },
+          "status": "completed"
+        }
+      ]
+    }
+  }
+}

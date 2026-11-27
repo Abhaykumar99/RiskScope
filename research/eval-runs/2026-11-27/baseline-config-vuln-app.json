@@ -1,0 +1,72 @@
+[
+  {
+    "category": "config",
+    "cve": null,
+    "cvss": null,
+    "file_path": "package.json",
+    "line_end": null,
+    "line_start": null,
+    "package_name": null,
+    "package_version": null,
+    "rule_id": "config/install-scripts",
+    "scanner": "semgrep",
+    "severity": "medium",
+    "vuln_id": null
+  },
+  {
+    "category": "config",
+    "cve": null,
+    "cvss": null,
+    "file_path": ".github/workflows/ci.yml",
+    "line_end": null,
+    "line_start": null,
+    "package_name": null,
+    "package_version": null,
+    "rule_id": "config/ci-force-install",
+    "scanner": "semgrep",
+    "severity": "medium",
+    "vuln_id": null
+  },
+  {
+    "category": "config",
+    "cve": null,
+    "cvss": null,
+    "file_path": "Dockerfile",
+    "line_end": 1,
+    "line_start": 1,
+    "package_name": null,
+    "package_version": null,
+    "rule_id": "config/docker-latest",
+    "scanner": "semgrep",
+    "severity": "medium",
+    "vuln_id": null
+  },
+  {
+    "category": "config",
+    "cve": null,
+    "cvss": null,
+    "file_path": "Dockerfile",
+    "line_end": 5,
+    "line_start": 5,
+    "package_name": null,
+    "package_version": null,
+    "rule_id": "config/docker-root",
+    "scanner": "semgrep",
+    "severity": "medium",
+    "vuln_id": null
+  },
+  {
+    "category": "config",
+    "cve": null,
+    "cvss": null,
+    "file_path": ".env",
+    "line_end": null,
+    "line_start": null,
+    "package_name": null,
+    "package_version": null,
+    "rule_id": "config/committed-env",
+    "scanner": "semgrep",
+    "severity": "high",
+    "vuln_id": null
+  }
+]

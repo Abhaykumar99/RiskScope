@@ -1,0 +1,8 @@
+[
+  {
+    "advisory": "GHSA-qw6h-vgh9-j6wx",
+    "cve": "CVE-2024-43796",
+    "package": "express",
+    "version": "4.19.2"
+  }
+]

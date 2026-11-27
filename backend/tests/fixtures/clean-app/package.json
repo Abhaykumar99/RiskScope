@@ -1,0 +1,12 @@
+{
+  "name": "clean-app",
+  "version": "1.0.0",
+  "description": "CLEAN FIXTURE for RiskScope tests \u2014 no seeded vulnerabilities. (Verified against live OSV data 2026-11-26: express 4.21.2 has no advisories; lodash was removed because every 4.17.x version carries a current GHSA advisory.)",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "express": "4.21.2"
+  }
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "advisory": "GHSA-qw6h-vgh9-j6wx",
+    "cve": "CVE-2024-43796",
+    "package": "express",
+    "version": "4.19.2"
+  },
+  {
+    "advisory": "GHSA-29mw-wpgm-hmr9",
+    "cve": "CVE-2020-28500",
+    "package": "lodash",
+    "version": "4.17.20"
+  },
+  {
+    "advisory": "GHSA-35jh-r3h4-6jhm",
+    "cve": "CVE-2021-23337",
+    "package": "lodash",
+    "version": "4.17.20"
+  },
+  {
+    "advisory": "GHSA-r5fr-rjxr-66jc",
+    "cve": "CVE-2026-4800",
+    "package": "lodash",
+    "version": "4.17.20"
+  },
+  {
+    "advisory": "GHSA-xxjr-mmjv-4gpg",
+    "cve": "CVE-2025-13465",
+    "package": "lodash",
+    "version": "4.17.20"
+  },
+  {
+    "advisory": "GHSA-xvch-5gv4-984h",
+    "cve": "CVE-2021-44906",
+    "package": "minimist",
+    "version": "1.2.5"
+  }
+]

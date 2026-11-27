@@ -1,0 +1,64 @@
+# RiskScope — development override (auto-loaded by `docker compose`).
+#
+# This file is ONLY for local development on the laptop. It publishes the
+# internal service ports on the host for debugging and adds a Vite dev
+# server service. Production must NOT load it:
+#   docker compose -f docker-compose.yml up -d --build   # prod: 80/443 only
+#   docker compose up --build                            # dev: this file applies
+#
+# Ports published here (dev only — ARCHITECTURE §6.1):
+#   api       8000  (FastAPI + /api/docs)
+#   db        5432  (PostgreSQL)
+#   redis     6379  (Redis)
+#   frontend  3000  (built SPA, served by its nginx stage)
+#   frontend-dev 5173 (Vite dev server, --profile dev only)
+
+services:
+  api:
+    ports:
+      - "8000:8000"
+
+  db:
+    ports:
+      - "5432:5432"
+
+  redis:
+    ports:
+      - "6379:6379"
+
+  frontend:
+    ports:
+      - "3000:80"
+
+  # Vite dev server with hot reload. Started ONLY with --profile dev:
+  #   docker compose --profile dev up frontend-dev
+  # Requires the frontend worker's package.json to define `npm run dev`
+  # (Vite, --host 0.0.0.0 --port 5173). The source is bind-mounted so
+  # edits on the laptop reload without a rebuild.
+  # NOTE: vite.config.ts defines no server.proxy, so the relative
+  # VITE_API_URL=/api/v1 does NOT work from the dev server (there is no
+  # nginx in front of :5173). For frontend-dev mode set in root .env:
+  #   VITE_API_URL=http://localhost:8000/api/v1
+  # (and keep http://localhost:5173 in ALLOWED_ORIGINS for CORS), or ask
+  # the frontend worker to add a server.proxy for /api -> localhost:8000.
+  # The built SPA on :3000 does NOT need this: frontend/nginx.conf
+  # proxies /api/ to the API container.
+  frontend-dev:
+    profiles:
+      - dev
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      target: build
+      args:
+        VITE_API_URL: ${VITE_API_URL:-/api/v1}
+    image: riskscope-frontend-dev:local
+    container_name: riskscope-frontend-dev
+    command: ["npm", "run", "dev", "--", "--host", "0.0.0.0", "--port", "5173"]
+    ports:
+      - "5173:5173"
+    volumes:
+      - ./frontend:/app
+      - /app/node_modules
+    environment:
+      VITE_API_URL: ${VITE_API_URL:-/api/v1}

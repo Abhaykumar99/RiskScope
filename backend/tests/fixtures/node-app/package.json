@@ -1,0 +1,1 @@
+{"dependencies":{"express":"^4.19.2"},"description":"Minimal Node.js fixture app for RiskScope Phase 1 ingest tests","main":"src/index.js","name":"node-app","scripts":{"start":"node src/index.js"},"version":"1.0.0"}

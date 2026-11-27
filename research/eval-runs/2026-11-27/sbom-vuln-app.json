@@ -1,0 +1,22 @@
+[
+  {
+    "is_direct": true,
+    "name": "express",
+    "version": "4.19.2"
+  },
+  {
+    "is_direct": true,
+    "name": "lodash",
+    "version": "4.17.20"
+  },
+  {
+    "is_direct": true,
+    "name": "minimist",
+    "version": "1.2.5"
+  },
+  {
+    "is_direct": false,
+    "name": "mocha",
+    "version": "10.7.0"
+  }
+]

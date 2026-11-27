@@ -1,0 +1,30 @@
+[
+  {
+    "category": "secret",
+    "cve": null,
+    "cvss": null,
+    "file_path": ".env",
+    "line_end": 8,
+    "line_start": 6,
+    "package_name": null,
+    "package_version": null,
+    "rule_id": "private-key",
+    "scanner": "gitleaks",
+    "severity": "high",
+    "vuln_id": null
+  },
+  {
+    "category": "secret",
+    "cve": null,
+    "cvss": null,
+    "file_path": ".env",
+    "line_end": 5,
+    "line_start": 5,
+    "package_name": null,
+    "package_version": null,
+    "rule_id": "slack-bot-token",
+    "scanner": "gitleaks",
+    "severity": "high",
+    "vuln_id": null
+  }
+]
